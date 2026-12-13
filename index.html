@@ -7,11 +7,12 @@
     <h1>Moisés Marquina J.</h1>
     <h2>Senior Data Engineer — Lakehouse & Backend Integration on Databricks &amp; Azure</h2>
     <p class="summary">
-      5+ years designing ETL/ELT pipelines and data processing solutions in highly traceable
-      fintech environments. Specialized in Lakehouse architectures, backend integration, and
-      financial process automation with Apache Spark, Airflow, Delta Lake, and
-      Bronze/Silver/Gold architectures — ensuring data quality, governance, and availability
-      in production.
+      Data Engineer with 5+ years of experience designing production-scale ETL/ELT pipelines
+      and cloud data platforms in high-traceability financial environments.
+      Specialized in Azure Databricks, PySpark, and Delta Lake, building standardized Medallion (Bronze/Silver/Gold) architectures governed by Unity Catalog.
+      Proven expertise in software engineering best practices—including CI/CD,
+      Infrastructure as Code (Terraform, Databricks Asset Bundles), idempotency, and Saga-based error handling—as well as deploying LLM-powered data pipelines into production.
+      Adept at collaborating with agile, international teams with extreme ownership and forensic attention to detail.
     </p>
     <div class="cta-group">
       <a class="btn btn-primary" href="CV.pdf">Download CV</a>
@@ -32,12 +33,14 @@
           <div class="job-date">Feb 2025 – Present</div>
         </div>
         <ul>
-          <li>Designed and implemented a standardized architecture for Python-based Data Pipelines on Databricks, integrating GitHub Actions (CI/CD), Ruff, OmegaConf, and Terraform (IaC).</li>
-          <li>Built automated financial reconciliation engines using matching rules, normalization, and transaction validation across multiple sources.</li>
-          <li>Implemented ETL/ELT pipelines on SQL and NoSQL databases ensuring integrity and traceability.</li>
-          <li>Designed RESTful APIs in Python for backend orchestration and alerting.</li>
-          <li>Orchestrated Bronze, Silver, and Gold data lake layers on Azure Blob Storage and Delta Lake.</li>
-          <li>Implemented secrets management, IAM roles, and token-based authentication.</li>
+          <li>Architected and deployed production-scale PySpark and SQL ETL/ELT pipelines on Azure Databricks and Delta Lake, establishing a standardized Medallion (Bronze/Silver/Gold) architecture governed via Unity Catalog.</li>
+          <li>Implemented full CI/CD and Infrastructure as Code (IaC) workflows using Databricks Asset Bundles (DABs), Terraform, GitHub Actions, Ruff, and OmegaConf to automate testing, code quality, and reproducible multi-environment deployments.</li>
+          <li>Engineered high-reliability financial reconciliation pipelines handling over 15,000 daily records, implementing idempotent Delta MERGE operations, Saga-based compensation patterns, and exponential backoff retries.</li>
+          <li>Built and deployed an LLM-based sentiment classification pipeline into production, orchestrating data ingestion, structured JSON schema enforcement, and analytical table loading.</li>
+          <li>Implemented different error-handling strategies for transient, ambiguous, and business errors, with retry policies and exponential backoff with jitter. Designed a saga-based compensation pattern to reverse partial state changes when failures occur in multi-step workflows.</li>
+          <li>Developed automated financial reconciliation processes using matching rules, data normalization, and validation across multiple sources.</li>
+          <li>Optimized MongoDB reads through batch prefetching and indexed queries, reducing full collection scans.</li>
+          <li>Designed and implemented a sentiment classification agent (positive/negative/neutral) for social media and app store reviews, orchestrating data ingestion, LLM-based processing with structured JSON output, and loading results into an analytics table</li>
         </ul>
       </div>
 
@@ -47,10 +50,10 @@
           <div class="job-date">Dec 2023 – Feb 2025</div>
         </div>
         <ul>
-          <li>Developed an internal ERP MVP with Python and Django.</li>
-          <li>Built automation workflows, alerting systems, and web scrapers.</li>
-          <li>Coordinated technical initiatives with international partners in English.</li>
-          <li>Worked under Agile Scrum using Jira and Confluence.</li>
+          <li>Administered and maintained PostgreSQL and MongoDB production databases, automating scheduled backup pipelines, monitoring health metrics, and optimizing query performance for critical financial operations.</li>
+          <li>Architected and developed an internal ERP MVP using Python and Django, building RESTful APIs and CRUD workflows to streamline operational processes and data management.</li>
+          <li>Engineered end-to-end automation workflows, alerting systems, and web scrapers, reducing manual operational overhead and improving incident response times.</li>
+          <li>Led and coordinated technical initiatives with international partners in English, driving cross-team alignment and delivery under Agile/Scrum methodologies.</li>
         </ul>
       </div>
 
